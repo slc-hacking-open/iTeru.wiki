@@ -1,1 +1,6 @@
-Welcome to the iTeru wiki!
+# iTeruとは？
+
+2019年度SLCハッカソンにて発案したトイレ・会議室の使用状況モニタリングシステムです。  
+現状、新宿グリーンタワービルの各会議室のモニタリングに対応しています。  
+
+### [iTeru](http://d26mqz3qyc17vw.cloudfront.net/)
